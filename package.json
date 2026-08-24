@@ -3,6 +3,7 @@
   "version": "0.3.2",
   "description": "Generating random strings (cryptographically strong) for NodeJS",
   "main": "index.js",
+  "types": "index.d.ts",
   "repository": {
     "url": "https://github.com/yanxi-com/nodejs-random-key.git",
     "type": "git"
